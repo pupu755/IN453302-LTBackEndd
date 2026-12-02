@@ -1,0 +1,12 @@
+# Giữ build context gọn nhẹ và không đưa bí mật vào Docker image
+.git/
+.gitignore
+.env
+.vs/
+.idea/
+**/bin/
+**/obj/
+docs/
+scripts/
+*.md
+*.user
